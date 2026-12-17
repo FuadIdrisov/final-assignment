@@ -1,0 +1,88 @@
+{
+  "winner": "Prophet",
+  "configs": {
+    "SeasonalNaive": "fixed",
+    "SARIMA": "fixed",
+    "AutoARIMA": "fixed",
+    "HoltWinters": "fixed",
+    "AutoETS": "fixed",
+    "AutoTheta": "fixed",
+    "Prophet": "fixed",
+    "Ridge": "long",
+    "RandomForest": "long",
+    "HistGradientBoosting": "long",
+    "MLP": "56",
+    "NBEATS": "56",
+    "NHITS": "56"
+  },
+  "comparison": {
+    "delta_mae": -22.805878684246437,
+    "bootstrap_ci95": [
+      -37.325662609229084,
+      -6.999706057865435
+    ],
+    "weeks_won": 9,
+    "wilcoxon_p_exploratory": 0.116668701171875
+  },
+  "diagnostics": {
+    "SeasonalNaive": {
+      "bias_lead1": -15.505186249999994,
+      "acf_lag1_weekly": -0.06429010829617941,
+      "ljung_box_lag3_p": 0.9013328656434185
+    },
+    "Prophet": {
+      "bias_lead1": -2.9564369899112393,
+      "acf_lag1_weekly": -0.001331096958616787,
+      "ljung_box_lag3_p": 0.9644568074885106
+    }
+  },
+  "radius": [
+    34.2758480817356,
+    37.340475485522575,
+    30.259328222346767,
+    36.53820133457316,
+    40.60536161658479,
+    58.19307146624715,
+    37.908383678379096
+  ],
+  "eda": {
+    "rows": 4145,
+    "start": "2006-01-01",
+    "end": "2017-05-07",
+    "mean": 1337.8399343787698,
+    "min": 842.395,
+    "max": 1709.5679999999998,
+    "weekday_means": [
+      1388.9840219594594,
+      1428.2628124999999,
+      1432.8828969594595,
+      1420.2955016891892,
+      1393.1861114864864,
+      1199.6712550675677,
+      1101.9953271500844
+    ],
+    "acf7": 0.8460821688671462,
+    "seasonal_strength": 0.8036383215815242,
+    "adf_p_level": 1.8737261223572518e-07,
+    "adf_p_diff7": 1.7205622013218446e-28,
+    "kpss_p_level": 0.014855087112714882,
+    "kpss_p_diff7": 0.1
+  },
+  "rows_total": 4383,
+  "runtime_seconds": 649.8947152000037,
+  "jobs": 6,
+  "periods": {
+    "calibration": {
+      "start": "2017-06-19",
+      "end": "2017-09-10"
+    },
+    "test": {
+      "start": "2017-09-11",
+      "end": "2017-12-31"
+    },
+    "validation": {
+      "start": "2017-05-08",
+      "end": "2017-06-18"
+    }
+  }
+}

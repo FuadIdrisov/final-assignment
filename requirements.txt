@@ -1,0 +1,15 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.18.1
+statsmodels==0.15.0
+matplotlib==3.11.2
+scikit-learn==1.10.0
+torch==2.15.0
+pytorch-lightning==2.6.6
+statsforecast==2.1.1
+mlforecast==1.1.0
+neuralforecast==3.4.1
+prophet==1.6.0
+holidays==0.111
+ipykernel==7.4.0
